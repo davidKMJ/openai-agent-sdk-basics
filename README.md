@@ -27,9 +27,6 @@ uv run streamlit run main.py
 # cd ../customer-support-agent
 # uv sync
 # uv run streamlit run main.py
-
-# Open in browser (if applicable)
-# http://localhost:8501
 ```
 
 Set `OPENAI_API_KEY` and `VECTOR_STORE_ID` in your environment (e.g., via `.env`) before running. The ChatGPT clone uploads files to the configured vector store for retrieval.
